@@ -33,8 +33,8 @@ Control your computer using hand gestures detected through your webcam — no ex
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/hamzaN1/hand-gesture-recognition-system.git
+cd hand-gesture-recognition-system
 ```
 
 **2. Install dependencies**
